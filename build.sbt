@@ -34,7 +34,7 @@ val jacksons       = Seq(
 ).map(_ % jacksonVersion) ++ jacksonDatabind
 
 val joda = Seq(
-  "joda-time" % "joda-time" % "2.15.1"
+  "joda-time" % "joda-time" % "2.15.2"
 )
 
 // Common settings
