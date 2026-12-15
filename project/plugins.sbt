@@ -5,7 +5,7 @@
 resolvers += Resolver.sonatypeCentralSnapshots
 
 addSbtPlugin(
-  "org.playframework" % "play-docs-sbt-plugin" % sys.props.getOrElse("play.version", "3.1.0-M10-6c6ea95b-SNAPSHOT")
+  "org.playframework" % "play-docs-sbt-plugin" % sys.props.getOrElse("play.version", "3.1.0-M10-8e58e0a9-SNAPSHOT")
 )
 
 addSbtPlugin("com.github.sbt" % "sbt-jmh" % "0.4.9")
